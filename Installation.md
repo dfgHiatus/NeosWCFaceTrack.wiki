@@ -1,7 +1,9 @@
 # Installation
-## Step Zero: Getting WCFaceTrack to Work
+## Step Zero: Getting a copy WCFaceTrack
 
-This page covers the installation process for avatars within NeosVR. This section presumes you have a running copy of WCFaceTrack, and a basic knowledge of NeosVR tools (such as the NeosVR Developer's ToolTip).
+This page covers the installation process for avatars within NeosVR. This section presumes you have basic knowledge of NeosVR tools (such as the NeosVR Developer's ToolTip).
+
+To get WCFaceTrack working, download the latest release and locate the file **facetrackerNeos.exe** under the Binary folder. This is what you'll run later!
 
 ## Step One: Getting a copy of the WCFaceTrack Installer
 To get a copy of the WCFaceTrack Installer, copy and paste this URL into the NeosVR Window: neosrec:///U-Ruz/R-14757885-7241-4011-abc9-f6724f806c72
@@ -50,3 +52,9 @@ Once you have dropped all of your desired Visemes onto the Canvas, you're ready 
 2) If you specified the "IK Solver Head Target", you'll need to click the button once after Setup. Weird but that's the only way we can set this up realistically ¯\_(ツ)_/¯ 
 
 ![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_5.png)
+
+## Step Three: 
+
+Finally, run **facetrackerNeos.exe** under the Binary folder. This will open a terminal window displaying the status of the program. 
+
+Ideally, it should print "Got Frame". If this is the case, it's working! :D
