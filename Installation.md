@@ -4,7 +4,7 @@
 This page covers the installation process for avatars within NeosVR. This section presumes you have a running copy of WCFaceTrack, and a basic knowledge of NeosVR tools (such as the NeosVR Developer's ToolTip).
 
 ## Step One: Getting a copy of the WCFaceTrack Installer
-To get a copy of the WCFaceTrack Installer, copy and paste this URL into the NeosVR Window: neosrec:///U-dfgHiatus/R-894c9457-dbf8-4049-82ab-d34087e3b875
+To get a copy of the WCFaceTrack Installer, copy and paste this URL into the NeosVR Window: neosrec:///U-Ruz/R-14757885-7241-4011-abc9-f6724f806c72
 
 It will spawn the public folder "dfg's Contraptions", which contains the WCFaceTrack Installer under:
 dfg's Contraptions / Logix and Tools / DIY Eye and Face Tracking / WCFaceTrack Installer
