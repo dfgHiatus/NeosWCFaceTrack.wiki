@@ -53,8 +53,8 @@ Once you have dropped all of your desired Visemes onto the Canvas, you're ready 
 
 ![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_5.png)
 
-## Step Three: 
+## Step Three: The Fun Part
 
 Finally, run **facetrackerNeos.exe** under the Binary folder. This will open a terminal window displaying the status of the program. 
 
-Ideally, it should print "Got Frame". If this is the case, it's working! :D
+Ideally, it should print "Got Frame". If this is the case, it's working! Now go make a funny face :D
