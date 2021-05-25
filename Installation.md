@@ -11,7 +11,7 @@ dfg's Contraptions / Logix and Tools / DIY Eye and Face Tracking / WCFaceTrack I
 
 Double click it to spawn it into the world.
 
-## Step Two:
+## Step Two: Using the WCFaceTrack Installer
 
 Take a second to admire the marvelous UIX canvas that has just spawned out in front of you. Next, use a Developer's ToolTip to inspect your avatar and locate your Visemes/Blendshapes (typically found under your Avatar's Body). 
 
@@ -35,6 +35,14 @@ You don't need to fill out all of the slots! Here is a list of all supported WCF
 |Other fields |Descriptions|
 |-------|-----------------|
 |`Gaze`  |What your eyes are looking at. This will always be the Eye Manager Slot Rotation|
-|`Gaze Sensitivity`  |A measure of how sensitive the gaze detection is on an XY place. Unless you absolutly have to, don't modify this.|
+|`Gaze Sensitivity`  |A measure of how sensitive the gaze detection is on an XY place. *Unless you absolutely have to, don't modify this.*|
 |`Head Proxy Target Rotation`  |The forward direction of your head. This will always be the Head Proxy Target Slot Rotation|
 |`IK Solver Head Target` |The Head Target Slot under the Avatar's IK component. This is experimental, you can leave this empty|
+
+## Step Three: Final Touches
+
+Once you have dropped all of your desired Visemes onto the Canvas, you're ready to setup! There are 2 final things to do here:
+1) While *in the avatar*, click on the "Setup!" button at the bottom. 
+2) If you specified the "IK Solver Head Target", you'll need to click the button once after Setup. Weird but that's the only way we can set this up realistically ¯\_(ツ)_/¯ 
+
+## Step Four: Done!
