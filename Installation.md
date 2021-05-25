@@ -6,16 +6,20 @@ This page covers the installation process for avatars within NeosVR. This sectio
 ## Step One: Getting a copy of the WCFaceTrack Installer
 To get a copy of the WCFaceTrack Installer, copy and paste this URL into the NeosVR Window: neosrec:///U-Ruz/R-14757885-7241-4011-abc9-f6724f806c72
 
-It will spawn the public folder "dfg's Contraptions", which contains the WCFaceTrack Installer under:
-dfg's Contraptions / Logix and Tools / DIY Eye and Face Tracking / WCFaceTrack Installer
+It will spawn the public folder "WCFaceTrack ", which contains the WCFaceTrack Installer.
 
-Double click it to spawn it into the world.
+![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_1.png)
 
 ## Step Two: Using the WCFaceTrack Installer
 
 Take a second to admire the marvelous UIX canvas that has just spawned out in front of you. Next, use a Developer's ToolTip to inspect your avatar and locate your Visemes/Blendshapes (typically found under your Avatar's Body). 
 
+![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_2.png)
+![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_3.png)
+
 From here, drag your desired Visemes onto the UIX canvas. You'll see the canvas buttons turn green when they've been inserted, you can always undo a placement if you make a mistake.
+
+![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_4.png)
 
 You don't need to fill out all of the slots! Here is a list of all supported WCFaceTrack Visemes:
 
@@ -45,4 +49,4 @@ Once you have dropped all of your desired Visemes onto the Canvas, you're ready 
 1) While *in the avatar*, click on the "Setup!" button at the bottom. 
 2) If you specified the "IK Solver Head Target", you'll need to click the button once after Setup. Weird but that's the only way we can set this up realistically ¯\_(ツ)_/¯ 
 
-## Step Four: Done!
+![](https://github.com/dfgHiatus/NeosWCFaceTrack/blob/master/Images/inst_5.png)
